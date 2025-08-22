@@ -1,10 +1,10 @@
 import React from 'react';
-import Reprts from '../../Components/LeadDashboard/Reports'
+import Reports from '../../Components/LeadDashboard/Reports'
 
 const Exports = () => {
   return (
     <div>
-      <Reprts/>
+      <Reports/>
     </div>
   )
 }

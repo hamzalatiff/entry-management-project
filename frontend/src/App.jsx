@@ -34,7 +34,7 @@ const router = createBrowserRouter([
         element:<TotalUser/>
       },
        {
-        path:"exports",
+        path:"export",
         element:<Exports/>
       },
       
